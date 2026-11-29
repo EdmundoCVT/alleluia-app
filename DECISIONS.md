@@ -1,4 +1,6 @@
 # Décisions
+- Décision V0.4 : Cloudflare Pages sur le compte utilisateur et l'URL `https://alleluia-app.pages.dev` sont l'unique référence de production. La source est `EdmundoCVT/alleluia-app`, branche `main`, sortie `dist`. L'ancien domaine `lasthill.chatgpt.site` est abandonné et ne doit plus être utilisé.
+- V0.4 : import ponctuel par fichier JSON confirmé, aucun accès direct ni synchronisation. Déduplication par titre et instant de début ; limite documentée.
 - PWA statique conservée pour réduire coûts et complexité ; stockage local non chiffré réservé aux données fictives.
 - Calendrier Apple : aucune API directe native depuis cette page ; passage manuel par Raccourcis et fichier envisagé, à valider sur appareil. Aucune écriture Apple implémentée.
 - Pas de clé IA côté client ; futur serveur authentifié, secrets serveur et confirmation des actions externes.
