@@ -5,3 +5,4 @@
 - Pas de déploiement avant protection vérifiée. Pages et Access envisagés, non configurés ; frais à vérifier.
 - Les événements sans fin ne permettent pas de détecter les conflits ; ceux couvrant plusieurs jours ne sont pas traités exhaustivement.
 - V0.3 : aucun déploiement public sans protection vérifiée. Les icônes et métadonnées iOS préparent l'installation, qui reste à valider sur iPhone.
+- Décision utilisateur du 2026-11-29 : `EdmundoCVT/alleluia-app` peut rester public pour la V0.3. Cette décision remplace la contrainte antérieure de dépôt privé. Le dépôt et le site ne doivent contenir que du code et des données fictives ; la sécurisation précédera l'intégration de données personnelles.
