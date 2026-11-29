@@ -1,4 +1,6 @@
 # Historique
+## V0.4 — en cours
+- L'import local conserve et affiche le lieu et la fin, compare les débuts par instant et permet de sélectionner à nouveau le même fichier. Validation iOS et calendrier fictif réel non effectuées.
 ## V0.2 — 2026-11-29
 - Conservation du prototype V0.1 ; import JSON acceptant une fin valide, conservation des dates de fin, signalement local de chevauchements limités.
 - Documentation de la passerelle manuelle iOS, des limites et de la préparation du déploiement privé et de l'IA.

@@ -1,4 +1,5 @@
 # Feuille de route
+- V0.4 : terminer et tester le raccourci sur iPhone avec un calendrier fictif ; vérifier l'import et le déploiement.
 - V0.2 : prototype local, import manuel de copie d'agenda, préparation accès privé et IA.
 - Prochaine priorité : tester le raccourci réel et l'import sur iPhone avec données fictives.
 - Ensuite : authentification, stockage privé, IA serveur, puis modification d'agenda avec confirmation et tests réels.
